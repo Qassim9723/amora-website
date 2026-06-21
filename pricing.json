@@ -1,0 +1,30 @@
+{
+  "currency": "USD",
+  "symbol": "$",
+  "updated": "2026-06-20",
+  "rooms": {
+    "deluxe":  { "name": "Deluxe Double Room",   "price": 45, "unit": "per night", "note": "Breakfast included" },
+    "premier": { "name": "Premier Double Room",  "price": 65, "unit": "per night", "note": "Breakfast included" },
+    "triple":  { "name": "Triple / Family Room", "price": 80, "unit": "per night", "note": "Breakfast included" }
+  },
+  "safari": {
+    "lagoon": { "name": "Lagoon & Mangrove Safari",      "price": 20, "unit": "per person" },
+    "kumana": { "name": "Kumana National Park Safari",   "price": 45, "unit": "per person" },
+    "sunset": { "name": "Sunset Boat Safari",            "price": 15, "unit": "per person" }
+  },
+  "vehicle": {
+    "van":     { "name": "Van / KDH \u2013 Island-wide",   "price": 70, "unit": "per day" },
+    "car":     { "name": "Car Rental (with driver)",       "price": 40, "unit": "per day" },
+    "bike":    { "name": "Motorbike Rental",                "price": 12, "unit": "per day" },
+    "scooter": { "name": "Scooter Rental",                  "price": 10, "unit": "per day" },
+    "airport": { "name": "Airport Pickup / Drop-off",       "price": 60, "unit": "per transfer" }
+  },
+  "surf": {
+    "lesson":  { "name": "Surf Lesson (2 hrs, with instructor)", "price": 20, "unit": "per person" },
+    "rental":  { "name": "Surfboard Rental",                      "price": 8,  "unit": "per day" },
+    "package": { "name": "5-Day Surf Package",                    "price": 85, "unit": "per person" }
+  },
+  "extra": {
+    "camping": { "name": "Night Camping", "price": 18, "unit": "per person" }
+  }
+}
